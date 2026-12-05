@@ -1,0 +1,1 @@
+> **Backup/clone of [MarshMeadow/stremio-kamyroll-addon-archive](https://github.com/MarshMeadow/stremio-kamyroll-addon-archive)** — mirrored copy for archival; development happens on the original repo.
